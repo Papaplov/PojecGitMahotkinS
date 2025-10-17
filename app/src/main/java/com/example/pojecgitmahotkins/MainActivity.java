@@ -21,6 +21,7 @@ public class MainActivity extends AppCompatActivity {
             return insets; //комментарий2
             SSS
                     DD
+                    //session1_1
         });
     }
 }
